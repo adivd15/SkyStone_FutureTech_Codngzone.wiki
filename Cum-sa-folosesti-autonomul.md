@@ -25,7 +25,10 @@ Daca va mai amintiti de la mate distanta pe care o sa se miste robotu o sa fie d
 `public void cremaliera(double speed, double movement, double timeoutS)`
 
 Asta cred ca e destul de self explanatory, cu funtia asta controlezi cremaliera
-Dai la movement miscare pozitiva s-o intinzi
+Dai la movement miscare pozitiva s-o intinzi, negativa sa o strangi
+
+` public void brat(double speed, double movement, double timeoutS)`
+Same shit, pozitiva ridici, negativa cobori
 
 
 
